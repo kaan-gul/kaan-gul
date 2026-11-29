@@ -1,0 +1,32 @@
+name: GitHub kartlarını güncelle
+
+on:
+  schedule:
+    - cron: "0 */6 * * *" # 6 saatte bir
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Kartları üret
+        run: node scripts/generate.mjs
+        env:
+          GH_TOKEN: ${{ secrets.STATS_TOKEN }}
+
+      - name: Değişiklik varsa commit'le
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cards/
+          git diff --cached --quiet || git commit -m "Kartları güncelle [skip ci]"
+          git push

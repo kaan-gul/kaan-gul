@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="196" viewBox="0 0 300 196" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Most Used Languages</title>
+  <style>
+    .header { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #abd200; }
+    .lang { font: 400 11px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #68b587; }
+  </style>
+  <rect x="0.5" y="0.5" rx="4.5" width="299" height="195" fill="#0a0f0b" stroke="#e4e2e2"/>
+  <text class="header" x="25" y="35">Most Used Languages</text>
+  <g transform="translate(25, 60)">
+    <mask id="bar-mask"><rect x="0" y="0" width="250" height="8" rx="5" fill="white"/></mask>
+    <g mask="url(#bar-mask)"><rect x="0.00" y="0" width="162.51" height="8" fill="#555555"/><rect x="162.51" y="0" width="31.64" height="8" fill="#00B4AB"/><rect x="194.15" y="0" width="30.49" height="8" fill="#3572A5"/><rect x="224.64" y="0" width="13.82" height="8" fill="#f1e05a"/><rect x="238.46" y="0" width="5.80" height="8" fill="#f34b7d"/><rect x="244.26" y="0" width="5.74" height="8" fill="#e34c26"/></g>
+  </g>
+  <g transform="translate(25, 92)">
+    <g transform="translate(0, 0)">
+      <circle cx="5" cy="6" r="5" fill="#555555"/>
+      <text class="lang" x="15" y="10">C 65.00%</text>
+    </g>
+    <g transform="translate(150, 0)">
+      <circle cx="5" cy="6" r="5" fill="#00B4AB"/>
+      <text class="lang" x="15" y="10">Dart 12.66%</text>
+    </g>
+    <g transform="translate(0, 32)">
+      <circle cx="5" cy="6" r="5" fill="#3572A5"/>
+      <text class="lang" x="15" y="10">Python 12.20%</text>
+    </g>
+    <g transform="translate(150, 32)">
+      <circle cx="5" cy="6" r="5" fill="#f1e05a"/>
+      <text class="lang" x="15" y="10">JavaScript 5.53%</text>
+    </g>
+    <g transform="translate(0, 64)">
+      <circle cx="5" cy="6" r="5" fill="#f34b7d"/>
+      <text class="lang" x="15" y="10">C++ 2.32%</text>
+    </g>
+    <g transform="translate(150, 64)">
+      <circle cx="5" cy="6" r="5" fill="#e34c26"/>
+      <text class="lang" x="15" y="10">HTML 2.29%</text>
+    </g>
+  </g>
+</svg>
