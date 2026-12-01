@@ -8,16 +8,16 @@
   <text class="header" x="25" y="35">Most Used Languages</text>
   <g transform="translate(25, 60)">
     <mask id="bar-mask"><rect x="0" y="0" width="250" height="8" rx="5" fill="white"/></mask>
-    <g mask="url(#bar-mask)"><rect x="0.00" y="0" width="161.10" height="8" fill="#555555"/><rect x="161.10" y="0" width="31.37" height="8" fill="#00B4AB"/><rect x="192.47" y="0" width="30.23" height="8" fill="#3572A5"/><rect x="222.69" y="0" width="15.87" height="8" fill="#f1e05a"/><rect x="238.56" y="0" width="5.75" height="8" fill="#f34b7d"/><rect x="244.31" y="0" width="5.69" height="8" fill="#e34c26"/></g>
+    <g mask="url(#bar-mask)"><rect x="0.00" y="0" width="161.06" height="8" fill="#555555"/><rect x="161.06" y="0" width="31.42" height="8" fill="#00B4AB"/><rect x="192.48" y="0" width="30.22" height="8" fill="#3572A5"/><rect x="222.70" y="0" width="15.87" height="8" fill="#f1e05a"/><rect x="238.57" y="0" width="5.75" height="8" fill="#f34b7d"/><rect x="244.32" y="0" width="5.68" height="8" fill="#e34c26"/></g>
   </g>
   <g transform="translate(25, 92)">
     <g transform="translate(0, 0)">
       <circle cx="5" cy="6" r="5" fill="#555555"/>
-      <text class="lang" x="15" y="10">C 64.44%</text>
+      <text class="lang" x="15" y="10">C 64.42%</text>
     </g>
     <g transform="translate(150, 0)">
       <circle cx="5" cy="6" r="5" fill="#00B4AB"/>
-      <text class="lang" x="15" y="10">Dart 12.55%</text>
+      <text class="lang" x="15" y="10">Dart 12.57%</text>
     </g>
     <g transform="translate(0, 32)">
       <circle cx="5" cy="6" r="5" fill="#3572A5"/>
