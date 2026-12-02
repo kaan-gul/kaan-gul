@@ -38,7 +38,7 @@
     </g>
   <g transform="translate(367, 107.5)">
     <circle class="rank-ring" cx="0" cy="0" r="40"/>
-    <circle class="rank-progress" cx="0" cy="0" r="40" stroke-dasharray="251.32741228718345" stroke-dashoffset="118.6447880359936" transform="rotate(-90)"/>
+    <circle class="rank-progress" cx="0" cy="0" r="40" stroke-dasharray="251.32741228718345" stroke-dashoffset="118.64260314956817" transform="rotate(-90)"/>
     <text class="rank-text" x="0" y="0" text-anchor="middle" dominant-baseline="central">A+</text>
   </g>
 </svg>

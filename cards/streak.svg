@@ -23,9 +23,9 @@
     </mask>
     <circle cx="0" cy="71" r="40" fill="none" stroke="#b7d364" stroke-width="5" mask="url(#ring-mask)"/>
     <g transform="translate(-10.5, 10) scale(1.05)"><path fill="#b7d364" d="M12 0C12.9 4.2 16.6 6.1 17.7 10.2 18.9 14.7 16.4 19.5 12 20.4 7.6 21.3 3.4 18.2 3.1 13.7 2.9 10.9 4.2 8.4 6.3 6.9 6 8.5 6.6 10.2 8 11 8.4 7 10.6 4.4 12 0Z"/></g>
-    <text class="num" y="81">11</text>
+    <text class="num" y="81">0</text>
     <text class="label-strong" y="140">Current Streak</text>
-    <text class="date" y="166">Nov 20 - Nov 30, 2026</text>
+    <text class="date" y="166">—</text>
   </g>
 
   <g transform="translate(412.5, 48)" text-anchor="middle">
