@@ -17,8 +17,8 @@ I build mobile products and embedded systems. I co-founded and develop **Anlio**
 
 | Project | What it is | Built with |
 |---|---|---|
-| **[Anlio](https://anlio.app)** | Digital question notebook for exam students. Snap a question, auto-tag it with image recognition, schedule reviews, and get AI-driven weak-topic analysis. Live on **Play Store & App Store**. 150K TL grant from T3 Deneyap Venture Program. | Flutter · Dart · AWS Fargate · RDS · S3 |
-| **[Space Bio Explorer](https://github.com/kaan-gul/space-bio-explorer)** | AI search engine over 600+ NASA space-biology papers, backed by a custom fine-tuned 8B LLM. Built in 48 hours. 🥇 **NASA Space Apps 2025 Isparta winner, Global Nominee** | Python · LLM fine-tuning · Hugging Face · JavaScript |
+| **[Anlio](https://anlio.app)** | Digital question notebook for exam students. Snap a question, auto-tag it with image recognition, schedule reviews, and get AI-driven weak-topic analysis. Live on **Play Store & App Store**. 150K TL grant from T3 Deneyap Venture Program. | Flutter · Dart · Python · AWS Fargate · RDS · S3 |
+| **[Space Bio Explorer](https://github.com/kaan-gul/space-bio-explorer)** | AI search engine over 600+ NASA space-biology papers, backed by a custom fine-tuned 8B LLM. Built in 48 hours. 🥇 **NASA Space Apps 2025 Isparta winner, Global Nominee** | Python · LLM fine-tuning · Hugging Face |
 | **Kutay Rocket Avionics** | Flight computer firmware for a TEKNOFEST high-altitude rocket: concurrent RTOS tasks, DMA-driven sensor processing, LoRa telemetry to the ground station. **TEKNOFEST 2026 finalist** | C · STM32 · FreeRTOS · LoRa |
 | **Zirainsan** | Autonomous tomato-harvesting robot prototype. Custom dataset, YOLOv8 trained on Colab, real-time detection on a Raspberry Pi 5 camera, ESP32/Arduino sensor circuits. **TEKNOFEST 2024 finalist** | Python · YOLOv8 · OpenCV · Raspberry Pi · ESP32 |
 
@@ -41,8 +41,8 @@ I build mobile products and embedded systems. I co-founded and develop **Anlio**
 |---|---|
 | **Mobile** | Flutter, Dart, Kotlin, Android |
 | **Backend & Cloud** | AWS (Fargate, RDS, S3), Firebase |
-| **Embedded** | C, STM32, FreeRTOS, ESP32, Arduino, Raspberry Pi, LoRa, I²C / SPI / UART |
-| **AI / ML** | Python, YOLOv8, OpenCV, LLM fine-tuning, NumPy, scikit-learn |
+| **Embedded** | C, STM32, FreeRTOS, ESP32, Arduino, Raspberry Pi, LoRa|
+| **AI / ML** | Python, YOLOv8, OpenCV, LLM fine-tuning |
 | **Tools** | Git, VS Code, Android Studio, STM32CubeIDE, Google Colab |
 
 ---
