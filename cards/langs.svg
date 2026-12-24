@@ -8,32 +8,32 @@
   <text class="header" x="25" y="35">Most Used Languages</text>
   <g transform="translate(25, 60)">
     <mask id="bar-mask"><rect x="0" y="0" width="250" height="8" rx="5" fill="white"/></mask>
-    <g mask="url(#bar-mask)"><rect x="0.00" y="0" width="159.65" height="8" fill="#555555"/><rect x="159.65" y="0" width="32.48" height="8" fill="#3572A5"/><rect x="192.13" y="0" width="31.02" height="8" fill="#00B4AB"/><rect x="223.15" y="0" width="14.96" height="8" fill="#f1e05a"/><rect x="238.11" y="0" width="6.07" height="8" fill="#f34b7d"/><rect x="244.18" y="0" width="5.82" height="8" fill="#e34c26"/></g>
+    <g mask="url(#bar-mask)"><rect x="0.00" y="0" width="157.95" height="8" fill="#555555"/><rect x="157.95" y="0" width="32.14" height="8" fill="#3572A5"/><rect x="190.08" y="0" width="30.69" height="8" fill="#00B4AB"/><rect x="220.77" y="0" width="16.77" height="8" fill="#f1e05a"/><rect x="237.54" y="0" width="6.46" height="8" fill="#e34c26"/><rect x="244.00" y="0" width="6.00" height="8" fill="#f34b7d"/></g>
   </g>
   <g transform="translate(25, 92)">
     <g transform="translate(0, 0)">
       <circle cx="5" cy="6" r="5" fill="#555555"/>
-      <text class="lang" x="15" y="10">C 63.86%</text>
+      <text class="lang" x="15" y="10">C 63.18%</text>
     </g>
     <g transform="translate(150, 0)">
       <circle cx="5" cy="6" r="5" fill="#3572A5"/>
-      <text class="lang" x="15" y="10">Python 12.99%</text>
+      <text class="lang" x="15" y="10">Python 12.86%</text>
     </g>
     <g transform="translate(0, 32)">
       <circle cx="5" cy="6" r="5" fill="#00B4AB"/>
-      <text class="lang" x="15" y="10">Dart 12.41%</text>
+      <text class="lang" x="15" y="10">Dart 12.27%</text>
     </g>
     <g transform="translate(150, 32)">
       <circle cx="5" cy="6" r="5" fill="#f1e05a"/>
-      <text class="lang" x="15" y="10">JavaScript 5.99%</text>
+      <text class="lang" x="15" y="10">JavaScript 6.71%</text>
     </g>
     <g transform="translate(0, 64)">
-      <circle cx="5" cy="6" r="5" fill="#f34b7d"/>
-      <text class="lang" x="15" y="10">C++ 2.43%</text>
+      <circle cx="5" cy="6" r="5" fill="#e34c26"/>
+      <text class="lang" x="15" y="10">HTML 2.58%</text>
     </g>
     <g transform="translate(150, 64)">
-      <circle cx="5" cy="6" r="5" fill="#e34c26"/>
-      <text class="lang" x="15" y="10">HTML 2.33%</text>
+      <circle cx="5" cy="6" r="5" fill="#f34b7d"/>
+      <text class="lang" x="15" y="10">C++ 2.40%</text>
     </g>
   </g>
 </svg>
